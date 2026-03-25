@@ -1,0 +1,908 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:atom="http://www.w3.org/2005/Atom">
+
+  <channel>
+    <title>Dan Carlin's Hardcore History</title>
+    <link>https://www.dancarlin.com/hardcore-history-series/</link>
+    <description>In "Hardcore History" journalist and broadcaster Dan Carlin takes his "Martian", unorthodox way of thinking and applies it to the past. Was Alexander the Great as bad a person as Adolf Hitler? What would Apaches with modern weapons be like? Will our modern civilization ever fall like civilizations from past eras? This isn't academic history (and Carlin isn't a historian) but the podcast's unique blend of high drama, masterful narration and Twilight Zone-style twists has entertained millions of listeners.</description>
+    <language>en-us</language>
+    <copyright>Dan Carlin</copyright>
+    <managingEditor>dan@dancarlin.com (Dan Carlin)</managingEditor>
+    <webMaster>dan@dancarlin.com (Dan Carlin)</webMaster>
+    <pubDate>Sun, 14 Jul 2018 00:00:00 +0000</pubDate>
+    <lastBuildDate>Sun, 14 Jul 2018 00:00:00 +0000</lastBuildDate>
+    <category>History</category>
+    <generator>Self-hosted feed</generator>
+    <docs>https://www.rssboard.org/rss-specification</docs>
+    <atom:link href="https://YOUR_DOMAIN/hardcore_history_feed.xml" rel="self" type="application/rss+xml"/>
+
+    <itunes:author>Dan Carlin</itunes:author>
+    <itunes:summary>Hardcore History is Dan Carlin's forum for exploring topics throughout world history.</itunes:summary>
+    <itunes:owner>
+      <itunes:name>Dan Carlin</itunes:name>
+      <itunes:email>dan@dancarlin.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://YOUR_DOMAIN/artwork/hardcore-history.jpg"/>
+    <itunes:category text="History"/>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+
+    <!-- ============================================================
+         EPISODES 1–62
+         Audio URLs: replace AUDIO_URL placeholders with actual files.
+         Duration format: HH:MM:SS or MM:SS
+         ============================================================ -->
+
+    <item>
+      <title>Show 62 - Supernova in the East I</title>
+      <description>The Asian theater of the Second World War is the backdrop for this series examining the Japanese Imperial war machine and its path of destruction across Asia and the Pacific.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh062-supernova-in-the-east-i.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-062</guid>
+      <pubDate>Sat, 14 Jul 2018 00:00:00 +0000</pubDate>
+      <itunes:title>Supernova in the East I</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>04:28:00</itunes:duration>
+      <itunes:episode>62</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 61 - (Blitz) Painfotainment</title>
+      <description>Blitz episode examining humanity's complicated relationship with the spectacle of pain and suffering throughout history.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh061-painfotainment.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-061</guid>
+      <pubDate>Mon, 29 Jan 2018 00:00:00 +0000</pubDate>
+      <itunes:title>(Blitz) Painfotainment</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>04:34:00</itunes:duration>
+      <itunes:episode>61</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 60 - The Celtic Holocaust</title>
+      <description>Julius Caesar's brutal campaign in Gaul, a conflict that may have killed as many as one in four Gauls, is examined from multiple perspectives.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh060-the-celtic-holocaust.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-060</guid>
+      <pubDate>Thu, 10 Aug 2017 00:00:00 +0000</pubDate>
+      <itunes:title>The Celtic Holocaust</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>06:00:00</itunes:duration>
+      <itunes:episode>60</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 59 - (Blitz) The Destroyer of Worlds</title>
+      <description>Blitz episode exploring the atomic bombings of Japan, the Manhattan Project, and the dawn of the nuclear age.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh059-the-destroyer-of-worlds.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-059</guid>
+      <pubDate>Tue, 24 Jan 2017 00:00:00 +0000</pubDate>
+      <itunes:title>(Blitz) The Destroyer of Worlds</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>05:53:00</itunes:duration>
+      <itunes:episode>59</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 58 - Kings of Kings III</title>
+      <description>The final part of the Achaemenid Persian Empire saga, covering the collision with the Greeks and the eventual conquest by Alexander.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh058-kings-of-kings-iii.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-058</guid>
+      <pubDate>Sun, 07 Aug 2016 00:00:00 +0000</pubDate>
+      <itunes:title>Kings of Kings III</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>05:03:00</itunes:duration>
+      <itunes:episode>58</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 57 - Kings of Kings II</title>
+      <description>Continuing the epic story of the Achaemenid Persian Empire and its rulers, exploring the zenith of Persian power.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh057-kings-of-kings-ii.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-057</guid>
+      <pubDate>Sun, 20 Mar 2016 00:00:00 +0000</pubDate>
+      <itunes:title>Kings of Kings II</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>04:18:00</itunes:duration>
+      <itunes:episode>57</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 56 - Kings of Kings</title>
+      <description>The story of the Achaemenid Persian Empire, the greatest empire the ancient world had ever seen, and the extraordinary rulers who built it.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh056-kings-of-kings.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-056</guid>
+      <pubDate>Thu, 29 Oct 2015 00:00:00 +0000</pubDate>
+      <itunes:title>Kings of Kings</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>03:37:00</itunes:duration>
+      <itunes:episode>56</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 55 - Blueprint for Armageddon VI</title>
+      <description>The final chapter of the World War One series, covering the last campaigns, armistice, and the devastating legacy of the Great War.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh055-blueprint-for-armageddon-vi.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-055</guid>
+      <pubDate>Wed, 06 May 2015 00:00:00 +0000</pubDate>
+      <itunes:title>Blueprint for Armageddon VI</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>04:17:00</itunes:duration>
+      <itunes:episode>55</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 54 - Blueprint for Armageddon V</title>
+      <description>Continuing the World War One series through the meat grinder of attrition warfare, revolutionary upheaval, and the entry of the United States.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh054-blueprint-for-armageddon-v.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-054</guid>
+      <pubDate>Tue, 30 Dec 2014 00:00:00 +0000</pubDate>
+      <itunes:title>Blueprint for Armageddon V</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>04:30:00</itunes:duration>
+      <itunes:episode>54</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 53 - Blueprint for Armageddon IV</title>
+      <description>The World War One series continues through 1916 and the catastrophic battles of Verdun and the Somme—the apex of industrialized slaughter.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh053-blueprint-for-armageddon-iv.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-053</guid>
+      <pubDate>Sun, 17 Aug 2014 00:00:00 +0000</pubDate>
+      <itunes:title>Blueprint for Armageddon IV</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>03:56:00</itunes:duration>
+      <itunes:episode>53</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 52 - Blueprint for Armageddon III</title>
+      <description>The World War One series moves into the grinding stalemate of trench warfare and the emergence of new weapons and tactics born of desperation.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh052-blueprint-for-armageddon-iii.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-052</guid>
+      <pubDate>Thu, 24 Apr 2014 00:00:00 +0000</pubDate>
+      <itunes:title>Blueprint for Armageddon III</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>03:54:00</itunes:duration>
+      <itunes:episode>52</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 51 - Blueprint for Armageddon II</title>
+      <description>The opening campaigns of World War One unfold—the Schlieffen Plan's failure, the race to the sea, and the descent into trench warfare.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh051-blueprint-for-armageddon-ii.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-051</guid>
+      <pubDate>Thu, 30 Jan 2014 00:00:00 +0000</pubDate>
+      <itunes:title>Blueprint for Armageddon II</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>03:20:00</itunes:duration>
+      <itunes:episode>51</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 50 - Blueprint for Armageddon I</title>
+      <description>The origins of World War One—the powder keg of 1914 Europe, the alliance systems, arms races, and the assassination that set the world ablaze.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh050-blueprint-for-armageddon-i.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-050</guid>
+      <pubDate>Tue, 29 Oct 2013 00:00:00 +0000</pubDate>
+      <itunes:title>Blueprint for Armageddon I</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>03:07:00</itunes:duration>
+      <itunes:episode>50</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 49 - The American Peril</title>
+      <description>The story of American imperialism at the turn of the 20th century—the Spanish-American War, the Philippines insurgency, and the making of an empire.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh049-the-american-peril.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-049</guid>
+      <pubDate>Thu, 25 Jul 2013 00:00:00 +0000</pubDate>
+      <itunes:title>The American Peril</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>04:06:00</itunes:duration>
+      <itunes:episode>49</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 48 - Prophets of Doom</title>
+      <description>The Anabaptist siege of Münster in 1534-35—a bizarre, apocalyptic religious revolution that turned a German city into a polygamist theocratic nightmare.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh048-prophets-of-doom.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-048</guid>
+      <pubDate>Mon, 22 Apr 2013 00:00:00 +0000</pubDate>
+      <itunes:title>Prophets of Doom</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>04:28:00</itunes:duration>
+      <itunes:episode>48</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 47 - Wrath of the Khans V</title>
+      <description>The final installment of the Mongol saga, tracing the fragmentation of the empire, the Black Death, and the long shadow the Khans cast over history.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh047-wrath-of-the-khans-v.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-047</guid>
+      <pubDate>Sun, 13 Jan 2013 00:00:00 +0000</pubDate>
+      <itunes:title>Wrath of the Khans V</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>02:08:00</itunes:duration>
+      <itunes:episode>47</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 46 - Wrath of the Khans IV</title>
+      <description>The Mongol conquests continue westward through Russia and into Europe, with Carlin exploring the terror and near-annihilation of Western civilization.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh046-wrath-of-the-khans-iv.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-046</guid>
+      <pubDate>Tue, 13 Nov 2012 00:00:00 +0000</pubDate>
+      <itunes:title>Wrath of the Khans IV</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>01:33:00</itunes:duration>
+      <itunes:episode>46</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 45 - Wrath of the Khans III</title>
+      <description>Genghis Khan's successors carry the Mongol conquests into China, Persia, and beyond, reshaping the entire Eurasian landmass.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh045-wrath-of-the-khans-iii.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-045</guid>
+      <pubDate>Sun, 23 Sep 2012 00:00:00 +0000</pubDate>
+      <itunes:title>Wrath of the Khans III</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>01:30:00</itunes:duration>
+      <itunes:episode>45</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 44 - Wrath of the Khans II</title>
+      <description>The Mongol war machine reaches its terrifying peak as Genghis Khan turns his armies against the great Islamic civilizations of Central Asia.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh044-wrath-of-the-khans-ii.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-044</guid>
+      <pubDate>Tue, 31 Jul 2012 00:00:00 +0000</pubDate>
+      <itunes:title>Wrath of the Khans II</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>01:38:00</itunes:duration>
+      <itunes:episode>44</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 43 - Wrath of the Khans I</title>
+      <description>The rise of Genghis Khan and the Mongol Empire—one of history's most world-altering conquests begins on the steppes of Central Asia.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh043-wrath-of-the-khans-i.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-043</guid>
+      <pubDate>Thu, 14 Jun 2012 00:00:00 +0000</pubDate>
+      <itunes:title>Wrath of the Khans I</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>01:49:00</itunes:duration>
+      <itunes:episode>43</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 42 - (Blitz) Logical Insanity</title>
+      <description>Blitz episode examining the moral and strategic logic behind area bombing and the decision to use atomic weapons against Japan in World War Two.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh042-logical-insanity.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-042</guid>
+      <pubDate>Sun, 31 Mar 2012 00:00:00 +0000</pubDate>
+      <itunes:title>(Blitz) Logical Insanity</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>02:30:00</itunes:duration>
+      <itunes:episode>42</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 41 - Thor's Angels</title>
+      <description>The story of how the Germanic tribes—Visigoths, Vandals, Franks, and others—transformed from the scourge of Rome into the founders of medieval Europe.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh041-thors-angels.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-041</guid>
+      <pubDate>Thu, 19 Jan 2012 00:00:00 +0000</pubDate>
+      <itunes:title>Thor's Angels</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>04:06:00</itunes:duration>
+      <itunes:episode>41</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 40 - (Blitz) Radical Thoughts</title>
+      <description>Blitz episode exploring radical political ideas throughout history and whether some of history's most extreme thinkers were ahead of their time.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh040-radical-thoughts.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-040</guid>
+      <pubDate>Thu, 13 Oct 2011 00:00:00 +0000</pubDate>
+      <itunes:title>(Blitz) Radical Thoughts</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>02:40:00</itunes:duration>
+      <itunes:episode>40</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 39 - Death Throes of the Republic VI</title>
+      <description>The epic conclusion—Caesar crosses the Rubicon, civil war erupts, and the Roman Republic breathes its last. The age of emperors begins.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh039-death-throes-of-the-republic-vi.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-039</guid>
+      <pubDate>Thu, 30 Jun 2011 00:00:00 +0000</pubDate>
+      <itunes:title>Death Throes of the Republic VI</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>05:27:00</itunes:duration>
+      <itunes:episode>39</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 38 - Death Throes of the Republic V</title>
+      <description>The Roman Republic's crisis deepens—Caesar in Gaul, the First Triumvirate fractures, and the republic inches closer to its violent end.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh038-death-throes-of-the-republic-v.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-038</guid>
+      <pubDate>Fri, 01 Apr 2011 00:00:00 +0000</pubDate>
+      <itunes:title>Death Throes of the Republic V</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>01:27:00</itunes:duration>
+      <itunes:episode>38</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 37 - Death Throes of the Republic IV</title>
+      <description>Rome's republican institutions strain under the weight of corruption, violence, and the ambitions of men like Crassus, Pompey, and the young Julius Caesar.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh037-death-throes-of-the-republic-iv.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-037</guid>
+      <pubDate>Fri, 28 Jan 2011 00:00:00 +0000</pubDate>
+      <itunes:title>Death Throes of the Republic IV</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>01:27:00</itunes:duration>
+      <itunes:episode>37</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 36 - Death Throes of the Republic III</title>
+      <description>Spartacus, Sulla's dictatorship, and the unraveling of Roman political norms—the republic tears itself apart from within.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh036-death-throes-of-the-republic-iii.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-036</guid>
+      <pubDate>Sun, 31 Oct 2010 00:00:00 +0000</pubDate>
+      <itunes:title>Death Throes of the Republic III</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>01:42:00</itunes:duration>
+      <itunes:episode>36</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 35 - Death Throes of the Republic II</title>
+      <description>The Roman Republic confronts social war, the rise of Marius and Sulla, and the first use of Roman legions against Rome itself.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh035-death-throes-of-the-republic-ii.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-035</guid>
+      <pubDate>Sun, 29 Aug 2010 00:00:00 +0000</pubDate>
+      <itunes:title>Death Throes of the Republic II</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>01:35:00</itunes:duration>
+      <itunes:episode>35</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 34 - Death Throes of the Republic I</title>
+      <description>The beginning of the end for the Roman Republic—the Gracchi brothers attempt reform, the system resists, and political murder becomes normalized.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh034-death-throes-of-the-republic-i.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-034</guid>
+      <pubDate>Mon, 28 Jun 2010 00:00:00 +0000</pubDate>
+      <itunes:title>Death Throes of the Republic I</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>01:23:00</itunes:duration>
+      <itunes:episode>34</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 33 - (Blitz) Old School Toughness</title>
+      <description>Blitz episode examining the extreme hardships endured by soldiers and civilians throughout history and what it reveals about human resilience and brutality.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh033-old-school-toughness.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-033</guid>
+      <pubDate>Tue, 27 Apr 2010 00:00:00 +0000</pubDate>
+      <itunes:title>(Blitz) Old School Toughness</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>01:02:00</itunes:duration>
+      <itunes:episode>33</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 32 - Globalization Unto Death</title>
+      <description>How the Mongol-facilitated trade networks of the 14th century inadvertently carried the Black Death across Eurasia, reshaping civilization.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh032-globalization-unto-death.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-032</guid>
+      <pubDate>Sat, 27 Feb 2010 00:00:00 +0000</pubDate>
+      <itunes:title>Globalization Unto Death</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>01:32:00</itunes:duration>
+      <itunes:episode>32</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 31 - (Blitz) Suffer the Children</title>
+      <description>Blitz episode on how children have been treated throughout history—as soldiers, laborers, sacrifices, and collateral damage.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh031-suffer-the-children.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-031</guid>
+      <pubDate>Wed, 09 Dec 2009 00:00:00 +0000</pubDate>
+      <itunes:title>(Blitz) Suffer the Children</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>00:58:00</itunes:duration>
+      <itunes:episode>31</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 30 - Ghosts of the Ostfront IV</title>
+      <description>The final chapter of the Eastern Front saga—Stalingrad's aftermath, Operation Bagration, and the Red Army's devastating march to Berlin.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh030-ghosts-of-the-ostfront-iv.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-030</guid>
+      <pubDate>Sat, 10 Oct 2009 00:00:00 +0000</pubDate>
+      <itunes:title>Ghosts of the Ostfront IV</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>01:39:00</itunes:duration>
+      <itunes:episode>30</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 29 - Ghosts of the Ostfront III</title>
+      <description>The Eastern Front reaches its bloodiest phase—Stalingrad, the siege of Leningrad, and the total war ideology consuming millions of lives.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh029-ghosts-of-the-ostfront-iii.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-029</guid>
+      <pubDate>Mon, 10 Aug 2009 00:00:00 +0000</pubDate>
+      <itunes:title>Ghosts of the Ostfront III</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>01:30:00</itunes:duration>
+      <itunes:episode>29</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 28 - Ghosts of the Ostfront II</title>
+      <description>Operation Barbarossa unfolds—the largest military invasion in history, and the ideological war of annihilation Hitler unleashed on the Soviet Union.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh028-ghosts-of-the-ostfront-ii.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-028</guid>
+      <pubDate>Wed, 17 Jun 2009 00:00:00 +0000</pubDate>
+      <itunes:title>Ghosts of the Ostfront II</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>01:30:00</itunes:duration>
+      <itunes:episode>28</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 27 - Ghosts of the Ostfront I</title>
+      <description>The Eastern Front of World War Two—Slate's pick for the 5th best podcast episode of all time. The war between Nazi Germany and the Soviet Union begins.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh027-ghosts-of-the-ostfront-i.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-027</guid>
+      <pubDate>Sun, 19 Apr 2009 00:00:00 +0000</pubDate>
+      <itunes:title>Ghosts of the Ostfront I</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>01:06:00</itunes:duration>
+      <itunes:episode>27</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 26 - (Blitz) Addicted to Bondage</title>
+      <description>Blitz episode examining humanity's long and paradoxical relationship with slavery across civilizations and throughout history.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh026-addicted-to-bondage.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-026</guid>
+      <pubDate>Tue, 03 Feb 2009 00:00:00 +0000</pubDate>
+      <itunes:title>(Blitz) Addicted to Bondage</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>01:04:00</itunes:duration>
+      <itunes:episode>26</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 25 - The Dyer Outlook</title>
+      <description>Carlin interviews geopolitical analyst Gwynne Dyer on the future of warfare, climate change, and the shifting landscape of global conflict.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh025-the-dyer-outlook.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-025</guid>
+      <pubDate>Tue, 20 Jan 2009 00:00:00 +0000</pubDate>
+      <itunes:title>The Dyer Outlook</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>00:59:00</itunes:duration>
+      <itunes:episode>25</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 24 - Classical Hanson</title>
+      <description>Carlin interviews military historian Victor Davis Hanson on the Western way of war and its roots in ancient Greek civilization.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh024-classical-hanson.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-024</guid>
+      <pubDate>Fri, 21 Nov 2008 00:00:00 +0000</pubDate>
+      <itunes:title>Classical Hanson</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>00:35:00</itunes:duration>
+      <itunes:episode>24</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 23 - Punic Nightmares III</title>
+      <description>The final act of Rome vs. Carthage—Scipio Africanus, Zama, and the eventual annihilation of Carthage. Rome becomes the Mediterranean's undisputed master.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh023-punic-nightmares-iii.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-023</guid>
+      <pubDate>Thu, 30 Oct 2008 00:00:00 +0000</pubDate>
+      <itunes:title>Punic Nightmares III</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>01:35:00</itunes:duration>
+      <itunes:episode>23</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 22 - Punic Nightmares II</title>
+      <description>Hannibal crosses the Alps and brings Rome to its knees at Cannae—one of the most devastating defeats in military history.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh022-punic-nightmares-ii.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-022</guid>
+      <pubDate>Thu, 18 Sep 2008 00:00:00 +0000</pubDate>
+      <itunes:title>Punic Nightmares II</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>01:18:00</itunes:duration>
+      <itunes:episode>22</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 21 - Punic Nightmares I</title>
+      <description>The first installment of the Punic Wars saga—Rome and Carthage, two civilizations on a collision course that will reshape the ancient world.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh021-punic-nightmares-i.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-021</guid>
+      <pubDate>Sun, 27 Jul 2008 00:00:00 +0000</pubDate>
+      <itunes:title>Punic Nightmares I</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>01:00:00</itunes:duration>
+      <itunes:episode>21</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 20 - (Blitz) History Under the Influence</title>
+      <description>Blitz episode on the role that alcohol, drugs, and altered states have played in shaping historical events and the decisions of leaders.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh020-history-under-the-influence.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-020</guid>
+      <pubDate>Tue, 06 May 2008 00:00:00 +0000</pubDate>
+      <itunes:title>(Blitz) History Under the Influence</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>00:40:00</itunes:duration>
+      <itunes:episode>20</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 19 - Apache Tears</title>
+      <description>The story of the Apache people—their extraordinary resistance to the United States Army and the tragic end of Native American armed resistance in the Southwest.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh019-apache-tears.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-019</guid>
+      <pubDate>Fri, 14 Mar 2008 00:00:00 +0000</pubDate>
+      <itunes:title>Apache Tears</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>01:18:00</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 18 - A Fly on James Burke's Wall</title>
+      <description>Carlin riffs on historian and broadcaster James Burke's "Connections" approach—how seemingly unrelated events chain together to produce history.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh018-a-fly-on-james-burkes-wall.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-018</guid>
+      <pubDate>Wed, 02 Jan 2008 00:00:00 +0000</pubDate>
+      <itunes:title>A Fly on James Burke's Wall</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>00:44:00</itunes:duration>
+      <itunes:episode>18</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 17 - Judgment at Nineveh</title>
+      <description>The fall of the Assyrian Empire—one of ancient history's most feared military powers collapses with startling speed, raising questions about civilizational fragility.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh017-judgment-at-nineveh.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-017</guid>
+      <pubDate>Fri, 14 Dec 2007 00:00:00 +0000</pubDate>
+      <itunes:title>Judgment at Nineveh</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>01:04:00</itunes:duration>
+      <itunes:episode>17</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 16 - Nazi Tidbits</title>
+      <description>A collection of lesser-known stories and perspectives from the Third Reich era—the strange, the overlooked, and the morally complex.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh016-nazi-tidbits.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-016</guid>
+      <pubDate>Wed, 17 Oct 2007 00:00:00 +0000</pubDate>
+      <itunes:title>Nazi Tidbits</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>00:59:00</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 15 - Desperate Times</title>
+      <description>Examining history's most desperate moments—how individuals and civilizations behave when pushed to the absolute edge of survival.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh015-desperate-times.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-015</guid>
+      <pubDate>Thu, 30 Aug 2007 00:00:00 +0000</pubDate>
+      <itunes:title>Desperate Times</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>00:41:00</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 14 - The Macedonian Soap Opera</title>
+      <description>The chaotic and bloody succession wars following Alexander the Great's death—the Diadochi tear his empire apart in a generation-long power struggle.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh014-the-macedonian-soap-opera.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-014</guid>
+      <pubDate>Wed, 18 Jul 2007 00:00:00 +0000</pubDate>
+      <itunes:title>The Macedonian Soap Opera</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>00:49:00</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 13 - Bubonic Nukes</title>
+      <description>The Black Death as a weapon of mass destruction—exploring the plague's catastrophic impact and drawing parallels to modern weapons of terror.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh013-bubonic-nukes.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-013</guid>
+      <pubDate>Wed, 13 Jun 2007 00:00:00 +0000</pubDate>
+      <itunes:title>Bubonic Nukes</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>00:47:00</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 12 - Steppe Stories</title>
+      <description>The nomadic peoples of the Eurasian steppe—their way of life, their military genius, and their repeated, world-shaking intrusions into settled civilization.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh012-steppe-stories.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-012</guid>
+      <pubDate>Tue, 08 May 2007 00:00:00 +0000</pubDate>
+      <itunes:title>Steppe Stories</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>00:58:00</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 11 - Thoughts on Churchill</title>
+      <description>An examination of Winston Churchill—the complexity, the contradictions, the genius, and the darkness of one of the 20th century's most consequential figures.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh011-thoughts-on-churchill.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-011</guid>
+      <pubDate>Wed, 11 Apr 2007 00:00:00 +0000</pubDate>
+      <itunes:title>Thoughts on Churchill</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>00:53:00</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 10 - The What-Ifs of 1066</title>
+      <description>Counterfactual history around the Norman Conquest—what if Harold had won at Hastings? How thin was the thread on which English and world history hung.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh010-the-what-ifs-of-1066.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-010</guid>
+      <pubDate>Tue, 13 Mar 2007 00:00:00 +0000</pubDate>
+      <itunes:title>The What-Ifs of 1066</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>00:47:00</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 9 - Darkness Buries the Bronze Age</title>
+      <description>The Bronze Age Collapse—one of history's greatest mysteries. Civilizations across the Mediterranean vanish almost simultaneously around 1200 BCE. Why?</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh009-darkness-buries-the-bronze-age.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-009</guid>
+      <pubDate>Fri, 16 Feb 2007 00:00:00 +0000</pubDate>
+      <itunes:title>Darkness Buries the Bronze Age</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>00:33:00</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 8 - Scars of the Great War</title>
+      <description>The psychological and physical wounds left by World War One—shell shock, trauma, and the war's invisible legacy on an entire generation.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh008-scars-of-the-great-war.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-008</guid>
+      <pubDate>Sat, 27 Jan 2007 00:00:00 +0000</pubDate>
+      <itunes:title>Scars of the Great War</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>00:40:00</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 7 - The X-History Files</title>
+      <description>Strange, unexplained, and anomalous moments from history—the questions that don't have clean answers and the mysteries that endure.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh007-the-x-history-files.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-007</guid>
+      <pubDate>Wed, 27 Dec 2006 00:00:00 +0000</pubDate>
+      <itunes:title>The X-History Files</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>00:31:00</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 6 - Shield of the West</title>
+      <description>The Battle of Marathon and the Greek wars against Persia—how a small coalition of city-states stood between Eastern imperial power and the nascent idea of the West.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh006-shield-of-the-west.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-006</guid>
+      <pubDate>Fri, 08 Dec 2006 00:00:00 +0000</pubDate>
+      <itunes:title>Shield of the West</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>00:59:00</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 5 - Meandering Through The Cold War</title>
+      <description>An early Carlin exploration of the Cold War—the paranoia, the proxy conflicts, the brinkmanship, and the strange logic of mutually assured destruction.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh005-meandering-through-the-cold-war.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-005</guid>
+      <pubDate>Tue, 14 Nov 2006 00:00:00 +0000</pubDate>
+      <itunes:title>Meandering Through The Cold War</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>00:48:00</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 4 - Romancing the Tribes</title>
+      <description>A look at the romanticized view of pre-civilized peoples—the "noble savage" myth vs. the brutal realities of life before recorded history.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh004-romancing-the-tribes.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-004</guid>
+      <pubDate>Tue, 24 Oct 2006 00:00:00 +0000</pubDate>
+      <itunes:title>Romancing the Tribes</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>00:31:00</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 3 - The Organization of Peace</title>
+      <description>How peace is organized and maintained throughout history—the institutions, treaties, and power structures that have kept (and failed to keep) civilizations from destroying each other.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh003-the-organization-of-peace.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-003</guid>
+      <pubDate>Wed, 04 Oct 2006 00:00:00 +0000</pubDate>
+      <itunes:title>The Organization of Peace</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>00:42:00</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 2 - Guns and Horses</title>
+      <description>How technology—specifically gunpowder and the horse—transformed warfare and power across civilizations in ways their inventors never anticipated.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh002-guns-and-horses.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-002</guid>
+      <pubDate>Tue, 26 Sep 2006 00:00:00 +0000</pubDate>
+      <itunes:title>Guns and Horses</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>00:34:00</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+    <item>
+      <title>Show 1 - Alexander Versus Hitler</title>
+      <description>The debut episode—Carlin asks whether a figure like Alexander the Great would be judged as a war criminal by modern standards, and what that says about moral relativism across time.</description>
+      <enclosure url="https://YOUR_DOMAIN/audio/hh001-alexander-versus-hitler.mp3" length="0" type="audio/mpeg"/>
+      <guid isPermaLink="false">hh-001</guid>
+      <pubDate>Wed, 26 Jul 2006 00:00:00 +0000</pubDate>
+      <itunes:title>Alexander Versus Hitler</itunes:title>
+      <itunes:author>Dan Carlin</itunes:author>
+      <itunes:duration>00:16:00</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>no</itunes:explicit>
+    </item>
+
+  </channel>
+</rss>
